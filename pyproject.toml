@@ -1,0 +1,25 @@
+[project]
+name = "man-translator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "lixuebing", email = "lixuebing@cqsoftware.com.cn" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=2.6.0",
+    "requests>=2.32.5",
+    "tenacity>=9.1.2",
+]
+
+[project.scripts]
+man-translator = "man-translator.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
